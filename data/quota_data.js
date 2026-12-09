@@ -11223,7 +11223,7 @@
 
 
    
-      {
+ {
         "Airport_Airline": "TLV-6H",
         "Quarter": "2026-Q4",
         "Quota": 36
@@ -11366,17 +11366,17 @@
     {
         "Airport_Airline": "AGP-FR",
         "Quarter": "2026-Q4",
-        "Quota": 33
+        "Quota": 30
     },
     {
         "Airport_Airline": "AHO-FR",
         "Quarter": "2026-Q4",
-        "Quota": 5
+        "Quota": 4
     },
     {
         "Airport_Airline": "ALC-FR",
         "Quarter": "2026-Q4",
-        "Quota": 23
+        "Quota": 21
     },
     {
         "Airport_Airline": "ARN-FR",
@@ -11436,12 +11436,12 @@
     {
         "Airport_Airline": "CFU-FR",
         "Quarter": "2026-Q4",
-        "Quota": 9
+        "Quota": 6
     },
     {
         "Airport_Airline": "CHQ-FR",
         "Quarter": "2026-Q4",
-        "Quota": 9
+        "Quota": 6
     },
     {
         "Airport_Airline": "CIA-FR",
@@ -11506,7 +11506,7 @@
     {
         "Airport_Airline": "LPA-FR",
         "Quarter": "2026-Q4",
-        "Quota": 25
+        "Quota": 20
     },
     {
         "Airport_Airline": "LPL-FR",
@@ -11521,12 +11521,12 @@
     {
         "Airport_Airline": "MAN-FR",
         "Quarter": "2026-Q4",
-        "Quota": 60
+        "Quota": 61
     },
     {
         "Airport_Airline": "MLA-FR",
         "Quarter": "2026-Q4",
-        "Quota": 33
+        "Quota": 50
     },
     {
         "Airport_Airline": "MRS-FR",
@@ -11566,7 +11566,7 @@
     {
         "Airport_Airline": "PMI-FR",
         "Quarter": "2026-Q4",
-        "Quota": 6
+        "Quota": 4
     },
     {
         "Airport_Airline": "PMO-FR",
@@ -11591,7 +11591,7 @@
     {
         "Airport_Airline": "RHO-FR",
         "Quarter": "2026-Q4",
-        "Quota": 9
+        "Quota": 6
     },
     {
         "Airport_Airline": "RMI-FR",
@@ -11601,7 +11601,7 @@
     {
         "Airport_Airline": "SKG-FR",
         "Quarter": "2026-Q4",
-        "Quota": 28
+        "Quota": 17
     },
     {
         "Airport_Airline": "SNN-FR",
@@ -11631,7 +11631,7 @@
     {
         "Airport_Airline": "TFS-FR",
         "Quarter": "2026-Q4",
-        "Quota": 50
+        "Quota": 40
     },
     {
         "Airport_Airline": "TIA-FR",
@@ -11661,7 +11661,7 @@
     {
         "Airport_Airline": "VLC-FR",
         "Quarter": "2026-Q4",
-        "Quota": 23
+        "Quota": 22
     },
     {
         "Airport_Airline": "WMI-FR",
@@ -11741,17 +11741,17 @@
     {
         "Airport_Airline": "LBA-LS",
         "Quarter": "2026-Q4",
-        "Quota": 7
+        "Quota": 6
     },
     {
         "Airport_Airline": "MAN-LS",
         "Quarter": "2026-Q4",
-        "Quota": 24
+        "Quota": 25
     },
     {
         "Airport_Airline": "NCL-LS",
         "Quarter": "2026-Q4",
-        "Quota": 7
+        "Quota": 6
     },
     {
         "Airport_Airline": "ZRH-LX",
@@ -11891,7 +11891,7 @@
     {
         "Airport_Airline": "RMO-W6",
         "Quarter": "2026-Q4",
-        "Quota": 19
+        "Quota": 12
     },
     {
         "Airport_Airline": "VCE-W6",
@@ -11901,7 +11901,7 @@
     {
         "Airport_Airline": "AGP-W6",
         "Quarter": "2026-Q4",
-        "Quota": 23
+        "Quota": 22
     },
     {
         "Airport_Airline": "AHO-W6",
@@ -11911,7 +11911,7 @@
     {
         "Airport_Airline": "ALC-W6",
         "Quarter": "2026-Q4",
-        "Quota": 23
+        "Quota": 22
     },
     {
         "Airport_Airline": "AMM-W6",
@@ -11981,7 +11981,7 @@
     {
         "Airport_Airline": "CFU-W6",
         "Quarter": "2026-Q4",
-        "Quota": 9
+        "Quota": 6
     },
     {
         "Airport_Airline": "CPH-W6",
@@ -12031,7 +12031,7 @@
     {
         "Airport_Airline": "FNC-W6",
         "Quarter": "2026-Q4",
-        "Quota": 17
+        "Quota": 30
     },
     {
         "Airport_Airline": "GDN-W6",
@@ -12056,7 +12056,7 @@
     {
         "Airport_Airline": "HER-W6",
         "Quarter": "2026-Q4",
-        "Quota": 9
+        "Quota": 6
     },
     {
         "Airport_Airline": "HRG-W6",
@@ -12076,7 +12076,7 @@
     {
         "Airport_Airline": "JTR-W6",
         "Quarter": "2026-Q4",
-        "Quota": 10
+        "Quota": 6
     },
     {
         "Airport_Airline": "KEF-W6",
@@ -12096,7 +12096,7 @@
     {
         "Airport_Airline": "LCA-W6",
         "Quarter": "2026-Q4",
-        "Quota": 33
+        "Quota": 34
     },
     {
         "Airport_Airline": "LGW-W6",
@@ -12111,7 +12111,7 @@
     {
         "Airport_Airline": "LPA-W6",
         "Quarter": "2026-Q4",
-        "Quota": 12
+        "Quota": 10
     },
     {
         "Airport_Airline": "LTN-W6",
@@ -12126,12 +12126,12 @@
     {
         "Airport_Airline": "MAH-W6",
         "Quarter": "2026-Q4",
-        "Quota": 6
+        "Quota": 4
     },
     {
         "Airport_Airline": "MLA-W6",
         "Quarter": "2026-Q4",
-        "Quota": 28
+        "Quota": 50
     },
     {
         "Airport_Airline": "NAP-W6",
@@ -12156,7 +12156,7 @@
     {
         "Airport_Airline": "PMI-W6",
         "Quarter": "2026-Q4",
-        "Quota": 5
+        "Quota": 4
     },
     {
         "Airport_Airline": "RAK-W6",
@@ -12171,12 +12171,12 @@
     {
         "Airport_Airline": "RMO-W6",
         "Quarter": "2026-Q4",
-        "Quota": 10
+        "Quota": 6
     },
     {
         "Airport_Airline": "SKG-W6",
         "Quarter": "2026-Q4",
-        "Quota": 28
+        "Quota": 17
     },
     {
         "Airport_Airline": "SKP-W6",
@@ -12211,7 +12211,7 @@
     {
         "Airport_Airline": "TFS-W6",
         "Quarter": "2026-Q4",
-        "Quota": 63
+        "Quota": 50
     },
     {
         "Airport_Airline": "TGD-W6",
@@ -12246,7 +12246,7 @@
     {
         "Airport_Airline": "VLC-W6",
         "Quarter": "2026-Q4",
-        "Quota": 20
+        "Quota": 17
     },
     {
         "Airport_Airline": "VNO-W6",
@@ -12266,7 +12266,7 @@
     {
         "Airport_Airline": "ZTH-W6",
         "Quarter": "2026-Q4",
-        "Quota": 10
+        "Quota": 6
     },
     {
         "Airport_Airline": "ADB-XQ",
@@ -12278,6 +12278,7 @@
         "Quarter": "2026-Q4",
         "Quota": 50
     }
+
         
 ]
             
