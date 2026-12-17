@@ -459,6 +459,12 @@ function route_mapping(currentQuarter, currentRoute) {
           newRoute = "VCE-W6";
       }
 
+      if (currentRoute == "RMO-W4") 
+      {
+          newRoute = "RMO-W6";
+      }
+
+
   }
 
   return newRoute;

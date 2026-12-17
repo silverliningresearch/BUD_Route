@@ -253,6 +253,9 @@ function prepareInterviewData() {
     var airport_airline = flight.Dest + "-" + flight.AirlineCode; //code for compare
     flight.Airport_Airline = airport_airline;
 
+    // map W4 W6
+    flight.Airport_Airline = route_mapping(currentQuarter, flight.Airport_Airline)
+
     //only get today & not departed flight
     if (((currentDate ==flight.Date) && notDeparted(flight.Time))
         || (nextDate ==flight.Date)

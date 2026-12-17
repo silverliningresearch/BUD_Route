@@ -11871,7 +11871,7 @@
     {
         "Airport_Airline": "FCO-W6",
         "Quarter": "2026-Q4",
-        "Quota": 50
+        "Quota": 100
     },
     {
         "Airport_Airline": "FMM-W6",
@@ -11886,12 +11886,12 @@
     {
         "Airport_Airline": "NAP-W6",
         "Quarter": "2026-Q4",
-        "Quota": 50
+        "Quota": 100
     },
     {
         "Airport_Airline": "RMO-W6",
         "Quarter": "2026-Q4",
-        "Quota": 12
+        "Quota": 18
     },
     {
         "Airport_Airline": "VCE-W6",
@@ -12023,11 +12023,7 @@
         "Quarter": "2026-Q4",
         "Quota": 50
     },
-    {
-        "Airport_Airline": "FCO-W6",
-        "Quarter": "2026-Q4",
-        "Quota": 50
-    },
+
     {
         "Airport_Airline": "FNC-W6",
         "Quarter": "2026-Q4",
@@ -12133,11 +12129,7 @@
         "Quarter": "2026-Q4",
         "Quota": 50
     },
-    {
-        "Airport_Airline": "NAP-W6",
-        "Quarter": "2026-Q4",
-        "Quota": 50
-    },
+
     {
         "Airport_Airline": "NCE-W6",
         "Quarter": "2026-Q4",
@@ -12168,11 +12160,7 @@
         "Quarter": "2026-Q4",
         "Quota": 50
     },
-    {
-        "Airport_Airline": "RMO-W6",
-        "Quarter": "2026-Q4",
-        "Quota": 6
-    },
+
     {
         "Airport_Airline": "SKG-W6",
         "Quarter": "2026-Q4",
